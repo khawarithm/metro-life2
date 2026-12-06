@@ -1,3 +1,4 @@
+#include <algorithm>
 #include "audio.h"
 #include <cmath>
 
